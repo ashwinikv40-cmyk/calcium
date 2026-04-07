@@ -1,6 +1,9 @@
 let digits = document.querySelectorAll(".btn-num");
 let result = document.querySelector(".result");
 
+let clear = document.getElementById("btn-clear");
+
+
 digits.forEach((digit) => {
   digit.addEventListener("click", (event) => {
     if (result.textContent === "0") {
@@ -10,3 +13,9 @@ digits.forEach((digit) => {
     result.textContent += digit.textContent;
   });
 });
+
+//getElementById , querySelector , querySelectorAll 
+
+clear.addEventListener("click",(event) => {
+  result.textContent = "0";
+})
